@@ -9,3 +9,7 @@ Veja [História do formDin4](https://github.com/bjverde/formDin/wiki/Hist%C3%B3r
 # Componentes feitos para o Adianti
 
 * https://blogdesprog.com.br/artigo/adianti-framework-relatorios-a-partir-de-um-tdatagrid
+
+# Referencias ao Adianti
+
+* AUGUSTO ROCHA, Ivan; BOGONI, Tales. Uma breve comparação entre o Adianti Framework e o ScriptCase para geração de código PHP. In: ESCOLA REGIONAL DE INFORMÁTICA DE MATO GROSSO (ERI-MT), 10. , 2019, Cuiabá. Os Anais da X Escola Regional de Informática de Mato Grosso. Porto Alegre: Sociedade Brasileira de Computação, nov. 2019 . p. 97-102. DOI: https://doi.org/10.5753/eri-mt.2019.8601. 
