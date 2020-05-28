@@ -14,8 +14,17 @@ Veja [História do formDin4](https://github.com/bjverde/formDin/wiki/Hist%C3%B3r
 
 # Referencias ao Adianti
 
-* CEAMI, Paulo. Laravel 7 ou Adianti 7 ? Crie "Sistemas" PHP em tempo record. Vídeo no YouTube https://www.youtube.com/watch?v=NjRmZveji8k
-
 * AUGUSTO ROCHA, Ivan; BOGONI, Tales. Uma breve comparação entre o Adianti Framework e o ScriptCase para geração de código PHP. In: ESCOLA REGIONAL DE INFORMÁTICA DE MATO GROSSO (ERI-MT), 10. , 2019, Cuiabá. Os Anais da X Escola Regional de Informática de Mato Grosso. Porto Alegre: Sociedade Brasileira de Computação, nov. 2019 . p. 97-102. DOI: https://doi.org/10.5753/eri-mt.2019.8601. 
 
 * Google Scholar mostrando referencias acadêmicas - https://scholar.google.com/scholar?hl=pt-BR&as_sdt=0%2C5&q=%22adianti+framework%22&btnG=
+
+
+# Vídeos sobre Adianti ou FormDin 5
+
+* CEAMI, Paulo. Laravel 7 ou Adianti 7 ? Crie "Sistemas" PHP em tempo record. Vídeo no YouTube https://www.youtube.com/watch?v=NjRmZveji8k
+
+* https://www.youtube.com/watch?v=v38W8fuwoE0
+
+* https://www.youtube.com/watch?v=7R-O2MQ1IPQ
+
+* https://www.youtube.com/watch?v=o7jCbZnVqzE
