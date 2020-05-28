@@ -8,9 +8,10 @@ Veja [História do formDin4](https://github.com/bjverde/formDin/wiki/Hist%C3%B3r
 * http://cerescidadao.rn.gov.br/ - acessado em 09/05/2020
 * http://www.infobitsolucoes.com/#sis_web - acessado em 16/05/2020. Empresa com alguns sistemas em Adianti
 
-# Componentes feitos para o Adianti
+# Componentes feitos para o Adianti e Projetos
 
 * https://blogdesprog.com.br/artigo/adianti-framework-relatorios-a-partir-de-um-tdatagrid
+* https://github.com/devalexandre/VComponetes 
 
 # Referencias ao Adianti
 
