@@ -23,7 +23,7 @@ Veja [História do formDin4](https://github.com/bjverde/formDin/wiki/Hist%C3%B3r
 
 * CEAMI, Paulo. Laravel 7 ou Adianti 7 ? Crie "Sistemas" PHP em tempo record. Vídeo no YouTube https://www.youtube.com/watch?v=NjRmZveji8k
 
-* https://www.youtube.com/watch?v=v38W8fuwoE0
+* Como preparar ambiente DEV para Adianti Framework Ubuntu 20.04 / POP_OS. https://www.youtube.com/watch?v=v38W8fuwoE0
 
 * https://www.youtube.com/watch?v=7R-O2MQ1IPQ
 
