@@ -61,3 +61,13 @@ class TFormDinDateValidatorMax extends TFieldValidator
 ?>
 
 ```
+
+Todo validador precisa ter um método validate($label, $value, $parameters = NULL) 
+* $label = o rotulo do campo 
+* $valor = valor do campo
+* $parameter = array com todos os parâmetros extras e necessários.
+
+No exemplo são 2 os parâmetros extras 
+* $parameters[0] = máscara campo Date ou DateTime no formato do Adianti
+* $parameters[1] = data limite no mesmo formato da máscara
+O método TdateTime::convertToMask recebe um valor a máscara de saída e a mascara de entrada. Depois tudo é convertido para DateTime usando o método diff é possível saber 
