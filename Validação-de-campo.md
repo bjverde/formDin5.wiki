@@ -3,9 +3,9 @@ Esse artigo foi criado para o Adianti FrameWork 7.2.2. Surgiu da necessidade de 
 Para os campos TDate e TDatetime uma validação da menor data possível e da maior data possível é algo interesse para diversos sistemas.
 
 Para criar um Validator basta seguir as etapas
-1 – Criar uma classe em app/lib/validador
-2 – Sua classe deve estender de TfieldValidator
-3 – Crie o método public function validate($label, $value, $parameters = NULL)
+1. Criar uma classe em app/lib/validador
+1. Sua classe deve estender de TfieldValidator
+1. Crie o método public function validate($label, $value, $parameters = NULL)
 
 Pronto essa é a estrutura básica!! 
 
